@@ -13,16 +13,10 @@ This repository contains my hands-on practice with vulnerable machines and cyber
 
 ## Completed Labs
 
-## Completed Labs
-
 ### VulnHub
 - [Kioptrix Level 1](VulnHub/Kioptrix-Level-1/README.md)
 - [Kioptrix Level 2](VulnHub/Kioptrix-Level-2/README.md)
-- DC-1
-
-### TryHackMe
-- RootMe
-- Pickle Rick
+- [DC-2](VulnHub/DC-2/README.md)
 ## Skills I'm Learning
 
 - Network Reconnaissance
