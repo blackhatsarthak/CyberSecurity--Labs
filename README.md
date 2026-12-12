@@ -17,8 +17,9 @@ This repository contains my hands-on practice with vulnerable machines and cyber
 - [DC-2](VulnHub/DC-2/README.md)
 
 ### TryHackMe
-- RootMe
-- Pickle Rick
+
+- [RootMe – Write-up](TryHackMe/RootMe/README.md)
+- [Pickle Rick – Write-up](TryHackMe/Pickle-Rick/README.md)
 
 ## Currently Working On
 
