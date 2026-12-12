@@ -11,14 +11,16 @@ This repository contains my hands-on practice with vulnerable machines and cyber
 
 ## Completed Labs
 
-| Platform | Machine |
-|---|---|
-| VulnHub | Kioptrix Level 1 |
-| VulnHub | Kioptrix Level 2 |
-| VulnHub | DC-1 |
-| TryHackMe | RootMe |
-| TryHackMe | Pickle Rick |
+## Completed Labs
 
+### VulnHub
+- [Kioptrix Level 1](VulnHub/Kioptrix-Level-1/README.md)
+- Kioptrix Level 2
+- DC-1
+
+### TryHackMe
+- RootMe
+- Pickle Rick
 ## Currently Working On
 
 - Metasploitable 2
