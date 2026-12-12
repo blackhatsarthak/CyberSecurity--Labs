@@ -9,14 +9,21 @@ This repository contains my hands-on practice with vulnerable machines and cyber
 - VulnHub
 - TryHackMe
 
-
-
 ## Completed Labs
 
 ### VulnHub
 - [Kioptrix Level 1](VulnHub/Kioptrix-Level-1/README.md)
 - [Kioptrix Level 2](VulnHub/Kioptrix-Level-2/README.md)
 - [DC-2](VulnHub/DC-2/README.md)
+
+### TryHackMe
+- RootMe
+- Pickle Rick
+
+## Currently Working On
+
+- Metasploitable 2
+
 ## Skills I'm Learning
 
 - Network Reconnaissance
@@ -25,7 +32,20 @@ This repository contains my hands-on practice with vulnerable machines and cyber
 - Vulnerability Analysis
 - Exploitation
 - Linux Privilege Escalation
+- Web Application Security
+
+## Tools
+
+- Kali Linux
+- Nmap
+- WPScan
+- CeWL
+- SSH
+
+## Learning Goal
+
+To develop practical skills in VAPT and Offensive Security through hands-on labs and continuous learning.
 
 ## Disclaimer
 
-All activities are performed in authorized lab environments for educational purposes.
+All activities are performed in authorized lab environments for educational purposes only.
