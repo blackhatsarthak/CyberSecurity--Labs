@@ -1,0 +1,203 @@
+Phishing Awareness & SMTP Email Simulation Lab
+
+1. Overview
+
+This lab was conducted to understand how phishing awareness exercises work and how email communication can be automated using Python and SMTP.
+
+The practical involved exploring SEToolkit in a controlled educational environment, understanding the structure of a simulated login page, and configuring Python to send a clearly labelled security-awareness simulation email.
+
+The exercise focused on understanding the technical concepts behind phishing, email delivery, and security awareness rather than collecting real credentials or compromising accounts.
+
+2. Objectives
+
+- Understand the basic concept of phishing attacks.
+- Explore SEToolkit and its security-awareness capabilities.
+- Understand how fake login pages can be used in phishing scenarios.
+- Learn how SMTP servers deliver emails.
+- Automate email delivery using Python.
+- Understand SMTP authentication and SSL/TLS.
+- Identify security risks associated with suspicious emails.
+- Learn how users can recognize phishing attempts.
+
+3. Tools and Technologies Used
+
+Tool| Purpose
+Kali Linux| Security testing environment
+SEToolkit| Exploring phishing-awareness techniques
+Python 3| Email automation
+smtplib| SMTP communication
+EmailMessage| Email formatting
+Gmail SMTP| Email delivery
+OpenSSL| TLS connection testing
+Netcat| SMTP connectivity testing
+
+4. Practical 1 — SEToolkit Exploration
+
+Introduction
+
+The Social-Engineer Toolkit (SET) is a framework used for authorized social-engineering security assessments and awareness exercises.
+
+During this practical, SEToolkit was explored to understand how phishing scenarios are structured.
+
+Activities Performed
+
+- Started SEToolkit in Kali Linux.
+- Explored its social-engineering features.
+- Studied the concept of website cloning.
+- Examined how fraudulent login interfaces can imitate legitimate websites.
+- Learned why users should verify website addresses before entering account information.
+
+Security Learning
+
+A login interface that looks familiar does not automatically mean the website is legitimate.
+
+Users should verify:
+
+- The actual domain name.
+- HTTPS and certificate information.
+- Unexpected login requests.
+- Suspicious links received through messages.
+- Requests for passwords or verification codes.
+
+Note: This was an educational exploration. No real credentials or third-party account information were collected or used.
+
+5. Practical 2 — Python SMTP Email Automation
+
+Introduction
+
+Python's "smtplib" library was used to understand how an application communicates with an SMTP server to deliver an email.
+
+A clearly labelled security-awareness simulation email was successfully sent to a consenting recipient.
+
+SMTP Configuration
+
+Parameter| Configuration
+SMTP Server| smtp.gmail.com
+Port| 465
+Protocol| SMTP over SSL
+Authentication| Gmail App Password
+Programming Language| Python 3
+
+Python Modules Explored
+
+- "smtplib" — SMTP communication.
+- "email.message" — Creating structured email messages.
+- "ssl" — Secure communication concepts.
+- "getpass" — Secure password input.
+
+Email Structure
+
+The simulation demonstrated the use of:
+
+- Sender address
+- Recipient address
+- Subject
+- Message body
+- SMTP authentication
+- Secure email transmission
+
+The message was explicitly labelled as a simulation and did not claim that an actual account security incident had occurred.
+
+6. SMTP Connectivity and Troubleshooting
+
+Several commands were used to investigate SMTP connectivity and encryption.
+
+python3 --version
+
+python3 -c "import smtplib; print('SMTP module available')"
+
+nc -vz smtp.gmail.com 587
+
+nc -vz smtp.gmail.com 465
+
+openssl s_client -starttls smtp -connect smtp.gmail.com:587 -crlf
+
+openssl s_client -connect smtp.gmail.com:465 -crlf -quiet
+
+python3 -c "import ssl; print(ssl.OPENSSL_VERSION)"
+
+Issues Encountered
+
+1. SMTP authentication failure
+
+Initially, the connection failed during authentication.
+
+The issue was resolved by generating a fresh Gmail App Password and using it for authentication.
+
+2. SMTP connection testing
+
+Connectivity was tested using Netcat and OpenSSL to verify that the SMTP ports were reachable and TLS communication was working.
+
+3. Understanding SMTP ports
+
+- Port 465: SMTP over implicit SSL/TLS.
+- Port 587: SMTP submission, commonly using STARTTLS.
+- Port 25: Traditionally used for server-to-server SMTP delivery.
+
+7. Understanding the Phishing Process
+
+The practical introduced the following high-level stages of a phishing attack:
+
+1. Preparation: An attacker prepares a message or impersonation scenario.
+2. Delivery: The message reaches a potential victim through email or another communication channel.
+3. Interaction: The recipient opens a link or interacts with the message.
+4. Fraudulent destination: The recipient may be directed to an impersonated website.
+5. Potential compromise: Information may be exposed if the recipient trusts the fraudulent destination.
+
+Understanding this process helps security professionals recognize and prevent social-engineering attacks.
+
+8. Defensive Security Learnings
+
+The practical highlighted several ways to identify and prevent phishing:
+
+- Check the actual sender address.
+- Inspect URLs before opening them.
+- Avoid entering passwords through unexpected links.
+- Enable multi-factor authentication.
+- Use a password manager.
+- Verify suspicious requests through official communication channels.
+- Configure SPF, DKIM and DMARC for organizational email security.
+- Report suspicious messages to the appropriate security team.
+
+9. Results
+
+The following learning outcomes were achieved:
+
+- Explored SEToolkit and its social-engineering features.
+- Understood the concept of phishing and website impersonation.
+- Successfully configured Python SMTP communication.
+- Successfully sent a labelled email simulation.
+- Tested SMTP connectivity using Netcat.
+- Inspected SMTP TLS connections using OpenSSL.
+- Troubleshot an SMTP authentication issue.
+- Understood basic email security and phishing prevention.
+
+10. Skills Gained
+
+- Social-engineering awareness
+- Phishing attack fundamentals
+- Python email automation
+- SMTP communication
+- SSL/TLS fundamentals
+- Network connectivity testing
+- Email authentication concepts
+- Basic cybersecurity investigation
+- Security awareness and prevention
+
+11. Ethical Considerations
+
+This practical was conducted for educational purposes in a controlled and authorized setting.
+
+No unauthorized accounts were accessed, no real credentials were collected, and no third-party systems were compromised.
+
+Any future practical involving phishing techniques will be restricted to explicitly authorized testing environments.
+
+12. Conclusion
+
+This practical provided an introduction to phishing awareness and email infrastructure through hands-on experimentation.
+
+Exploring SEToolkit helped explain how social-engineering scenarios can be constructed, while Python SMTP automation demonstrated how legitimate email delivery works.
+
+The exercise also highlighted the importance of email authentication, secure communication, user awareness and defensive security practices.
+
+Next Learning Objective: Study email authentication mechanisms (SPF, DKIM and DMARC), examine suspicious email headers, and perform controlled security assessments in an isolated laboratory.
